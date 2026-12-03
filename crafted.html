@@ -22,7 +22,6 @@
     color: #f5f5f5;
   }
 
-  /* মূল কার্ডের চারপাশে ঝকঝকে সাদা আলোর বর্ডার */
   .card-wrapper {
     width: 100%;
     max-width: 420px;
@@ -39,7 +38,6 @@
     transition: border-color 0.35s ease, box-shadow 0.35s ease;
   }
 
-  /* মিউজিক পেজ খুললে কার্ডের বর্ডার রাজকীয় রোজ-পিঙ্ক (Royal Rose-Pink Glow) হবে */
   .card-wrapper:has(#pageSwitch:checked) {
     border: 2px solid #ff2a85;
     box-shadow: 
@@ -222,57 +220,55 @@
     100% { left: 150%; }
   }
 
-  /* মিউজিক ড্রয়ার (রোজ-পিঙ্ক আভাযুক্ত) */
+  /* মিউজিক ড্রয়ার স্টাইল */
   .music-drawer {
     background: rgba(18, 12, 28, 0.92);
     border: 1px solid rgba(255, 42, 133, 0.55);
     border-radius: 14px;
     padding: 15px;
     margin-bottom: 18px;
-    box-shadow: inset 0 0 12px rgba(255, 42, 133, 0.2);
+    box-shadow: 0 0 15px rgba(255, 42, 133, 0.25);
   }
 
   .music-drawer h3 {
-    font-size: 13.5px;
+    font-size: 13px;
     color: #ffd700;
-    margin-bottom: 14px;
     text-align: center;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
   }
 
   .track-item {
     margin-bottom: 12px;
-    padding-bottom: 10px;
-    border-bottom: 1px dashed rgba(255, 255, 255, 0.15);
   }
 
   .track-item:last-child {
     margin-bottom: 0;
-    padding-bottom: 0;
-    border-bottom: none;
   }
 
   .track-title {
-    font-size: 12.5px;
-    color: #ff85b8;
-    margin-bottom: 6px;
     display: block;
-    font-weight: 500;
+    font-size: 12px;
+    color: #f0e6ff;
+    margin-bottom: 5px;
   }
 
-  audio {
+  .track-item audio {
     width: 100%;
     height: 34px;
     border-radius: 8px;
   }
 
+  /* বটম সেকশন (কন্টাক্ট এবং QR কোডের মাঝের স্পেস ঠিক করা হয়েছে) */
   .bottom-section {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: rgba(255, 255, 255, 0.05);
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 14px;
-    padding: 14px;
-    border: 1px solid rgba(255, 42, 133, 0.35);
+    padding: 12px 14px;
   }
 
   .secondary-contacts {
@@ -299,10 +295,6 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #1b1429;
-    font-size: 11px;
-    font-weight: 700;
-    text-align: center;
   }
 
   .qr-box img {
@@ -375,14 +367,14 @@
       <div class="track-item">
         <span class="track-title">1. Bhaj Le Ram - Sacred Devotional</span>
         <audio controls preload="metadata">
-          <source src="music3.mp3" type="audio/mpeg">
+          <source src="https://github.io" type="audio/mpeg">
         </audio>
       </div>
 
       <div class="track-item">
         <span class="track-title">2. Bhairavi - Morning Classical Raga</span>
         <audio controls preload="metadata">
-          <source src="music4.mp3" type="audio/mpeg">
+          <source src="https://github.io" type="audio/mpeg">
         </audio>
       </div>
     </div>
@@ -393,8 +385,8 @@
         <div>Alt. Ref 1: +91 9775116933</div>
         <div>Alt. Ref 2: +91 7063320748</div>
       </div>
-          <div class="qr-box">
-        <img src="qrcode2.png" alt="QR Code" style="width: 100%; height: 100%; object-fit: contain;">
+      <div class="qr-box">
+        <img src="https://qrserver.com" alt="QR Code">
       </div>
     </div>
 
