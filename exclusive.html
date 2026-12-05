@@ -163,14 +163,24 @@
     border: 1px solid rgba(255, 255, 255, 0.25);
   }
 
-  /* Music Toggle Button (Exclusive Global Design) */
+  /* Music Toggle Button */
   .btn-music {
     background: linear-gradient(135deg, #2e1a47, #4527a0);
     color: #ffd700;
     border: 1px solid rgba(255, 215, 0, 0.5);
   }
 
-  /* Light Sweep Effect (White/Pinkish Glow) */
+  /* Back Button inside Music Page */
+  .btn-back {
+    background: rgba(255, 215, 0, 0.15);
+    color: #ffd700;
+    border: 1px solid rgba(255, 215, 0, 0.4);
+    padding: 10px 14px;
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+
+  /* Light Sweep Effect */
   .action-btn::after {
     content: "";
     position: absolute;
@@ -189,33 +199,40 @@
     100% { left: 150%; }
   }
 
-  /* Hidden Music List Container */
-  .music-drawer {
+  /* Separate Music Page View */
+  .music-page {
     display: none;
-    background: rgba(18, 12, 28, 0.9);
-    border: 1px solid rgba(224, 176, 255, 0.3);
-    border-radius: 14px;
-    padding: 15px;
-    margin-bottom: 20px;
-    animation: fadeIn 0.4s ease;
+    animation: fadeIn 0.35s ease;
+  }
+
+  .main-card-page {
+    animation: fadeIn 0.35s ease;
   }
 
   @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(-8px); }
+    from { opacity: 0; transform: translateY(6px); }
     to { opacity: 1; transform: translateY(0); }
   }
 
-  .music-drawer h3 {
-    font-size: 13.5px;
+  .music-box {
+    background: rgba(18, 12, 28, 0.9);
+    border: 1px solid rgba(224, 176, 255, 0.3);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 10px;
+  }
+
+  .music-box h3 {
+    font-size: 14px;
     color: #ffd700;
-    margin-bottom: 12px;
+    margin-bottom: 14px;
     text-align: center;
     letter-spacing: 0.5px;
   }
 
   .track-item {
-    margin-bottom: 12px;
-    padding-bottom: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   }
 
@@ -226,7 +243,7 @@
   }
 
   .track-title {
-    font-size: 12px;
+    font-size: 12.5px;
     color: #e0b0ff;
     margin-bottom: 6px;
     display: block;
@@ -234,7 +251,7 @@
 
   audio {
     width: 100%;
-    height: 32px;
+    height: 34px;
     border-radius: 8px;
   }
 
@@ -293,73 +310,81 @@
 <div class="card-wrapper">
   <div class="exclusive-tag">✦ Exclusive Global Digital Card ✦</div>
 
-  
-  <div class="profile-header">
-    <div class="photo-box">
-      <img src="https://i.postimg.cc/K4XqYGKj/f2626ef5-74cc-4681-b0b1-c913b7dcc139-20260715-145941-0000.png" alt="Mr. Asim Krishna Roy">
+  <!-- PAGE 1: MAIN BUSINESS CARD -->
+  <div id="mainCardPage" class="main-card-page">
+    <div class="profile-header">
+      <div class="photo-box">
+        <!-- নিচের src অংশে আপনার ছবির সঠিক ফাইল নাম বা লিংক বসানো আছে -->
+        <img src="https://i.postimg.cc/K4XqYGKj/f2626ef5-74cc-4681-b0b1-c913b7dcc139-20260715-145941-0000.png" onerror="this.src='profile.jpg';" alt="Mr. Asim Krishna Roy">
+      </div>
+      <div class="info-box">
+        <h1>Mr. Asim Krishna Roy</h1>
+        <div class="designation">Online Global Marketing Specialist</div>
+        <div class="location">Purba Medinipur, WB, India - 721658</div>
+      </div>
     </div>
-    <div class="info-box">
-      <h1>Mr. Asim Krishna Roy</h1>
-      <div class="designation">Online Global Marketing Specialist</div>
-      <div class="location">Purba Medinipur, WB, India - 721658</div>
+
+    <!-- Primary Contact Highlight -->
+    <div class="email-priority-banner">
+      <span>★ Primary & Main Contact Method ★</span>
+      <strong>asimkroy43@gmail.com</strong>
+    </div>
+
+    <!-- Main Interactive Buttons -->
+    <div class="btn-group">
+      <!-- 1. Email Button (Fixed mailto link) -->
+      <a href="mailto:asimkroy43@https://gmail.com" class="action-btn btn-email">
+        ✉️ Email Me (Main Contact)
+      </a>
+
+      <!-- 2. Blogger Button -->
+      <a href="https://www.blogger.com" target="_blank" class="action-btn btn-blogger">
+        🌐 Visit My Official Blogger
+      </a>
+
+      <!-- 3. Open Separate Music Page Button -->
+      <button type="button" class="action-btn btn-music" onclick="openMusicPage()">
+        🎵 Exclusive Relaxing Music List
+      </button>
+    </div>
+
+    <!-- Secondary Info & QR Code -->
+    <div class="bottom-section">
+      <div class="secondary-contacts">
+        <span class="note">*For Direct Communication, Please Use Email</span>
+        <div>Alt. Ref 1: +91 9775116933</div>
+        <div>Alt. Ref 2: +91 7063320748</div>
+      </div>
+      <div class="qr-box">
+        <img src="qr-code1.png" alt="QR Code">
+      </div>
     </div>
   </div>
 
-  <!-- Primary Contact Highlight -->
-  <div class="email-priority-banner">
-    <span>★ Primary & Main Contact Method ★</span>
-    <strong>asimkroy43@gmail.com</strong>
-  </div>
-
-  <!-- Main Interactive Buttons -->
-  <div class="btn-group">
-    <!-- 1. Email Button -->
-    <a href="mailto:asimkroy43@://gmail.com" class="action-btn btn-email">
-      ✉️ Email Me (Main Contact)
-    </a>
-
-    <!-- 2. Blogger Button (Replace # with your Blogger URL) -->
-    <a href="https://blogger.com" target="_blank" class="action-btn btn-blogger">
-      🌐 Visit My Official Blogger
-    </a>
-
-     <!-- 3. Music List Toggle Button -->
-    <button type="button" class="action-btn btn-music" onclick="toggleMusicList()">
-      🎵 Exclusive Relaxing Music List
+  <!-- PAGE 2: SEPARATE MUSIC LIST PAGE -->
+  <div id="musicPage" class="music-page">
+    <button type="button" class="action-btn btn-back" onclick="closeMusicPage()">
+      ← Back to Digital Card
     </button>
-  </div>
 
-  <!-- Expandable Music List Section -->
-  <div class="music-drawer" id="musicDrawer">
-    <h3>✦ The Symphony of Life - Spiritual & Relaxing ✦</h3>
-    
-   <div class="track-item">
-      <span class="track-title">1. Peaceful Meditation Track</span>
-      <audio controls preload="metadata">
-        <source src="music1.mp3" type="audio/mpeg">
-        Your browser does not support the audio element.
-      </audio>
-    </div>
+    <div class="music-box">
+      <h3>✦ The Symphony of Life - Spiritual & Relaxing ✦</h3>
+      
+      <div class="track-item">
+        <span class="track-title">1. Peaceful Meditation Track</span>
+        <audio controls preload="metadata">
+          <source src="music1.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+      </div>
 
-    <div class="track-item">
-      <span class="track-title">2. Spiritual Relaxing Vibe</span>
-      <audio controls preload="metadata">
-        <source src="music2.mp3" type="audio/mpeg">
-        Your browser does not support the audio element.
-      </audio>
-    </div>
-
-
-
-  <!-- Secondary Info & QR Code -->
-  <div class="bottom-section">
-    <div class="secondary-contacts">
-      <span class="note">*For Direct Communication, Please Use Email</span>
-      <div>Alt. Ref 1: +91 9775116933</div>
-      <div>Alt. Ref 2: +91 7063320748</div>
-    </div>
-    <div class="qr-box">
-      <img src="qr-code1.png" alt="QR Code">
+      <div class="track-item">
+        <span class="track-title">2. Spiritual Relaxing Vibe</span>
+        <audio controls preload="metadata">
+          <source src="music2.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+      </div>
     </div>
   </div>
 
@@ -367,16 +392,22 @@
 </div>
 
 <script>
-  function toggleMusicList() {
-    var drawer = document.getElementById("musicDrawer");
-    if (drawer.style.display === "block") {
-      drawer.style.display = "none";
-    } else {
-      drawer.style.display = "block";
-    }
+  function openMusicPage() {
+    document.getElementById("mainCardPage").style.display = "none";
+    document.getElementById("musicPage").style.display = "block";
+  }
+
+  function closeMusicPage() {
+    // ফিরে যাওয়ার সময় চলমান গান বন্ধ করার জন্য
+    var audios = document.querySelectorAll("audio");
+    audios.forEach(function(audio) {
+      audio.pause();
+    });
+
+    document.getElementById("musicPage").style.display = "none";
+    document.getElementById("mainCardPage").style.display = "block";
   }
 </script>
 
 </body>
 </html>
-
