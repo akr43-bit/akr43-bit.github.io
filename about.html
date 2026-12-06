@@ -27,9 +27,26 @@
             border-radius: 20px;
             max-width: 440px;
             width: 100%;
-            padding: 30px 24px;
+            padding: 24px 24px 30px 24px;
             box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
             text-align: center;
+        }
+        .back-btn {
+            display: block;
+            width: 100%;
+            background: rgba(255, 215, 0, 0.14);
+            border: 1px solid rgba(255, 215, 0, 0.45);
+            color: #ffd700;
+            text-decoration: none;
+            padding: 10px 14px;
+            border-radius: 12px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            transition: background 0.3s, transform 0.2s;
+        }
+        .back-btn:hover, .back-btn:active {
+            background: rgba(255, 215, 0, 0.28);
         }
         .greeting {
             font-size: 1.05rem;
@@ -113,6 +130,8 @@
 <body>
 
     <div class="card">
+        <a href="https://akr43-bit.github.io/exclusive.html" class="back-btn">← Back to Digital Card</a>
+
         <div class="greeting">Dear Everyone,</div>
         <div class="event-title">♥️ Welcome to 👩‍❤️‍👨<br>my Wedding Anniversary</div>
         <div class="event-date">📅 1st September, 1996 at 08:30 PM</div>
