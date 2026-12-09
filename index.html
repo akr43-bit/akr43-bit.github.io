@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portfolio of Asim Krishna Roy, Online Marketing Specialist and Digital Marketing Services provider.">
-<title>Asim Krishna Roy | Online Marketing Specialist</title>
+<meta name="description" content="Portfolio of Asim Krishna Roy, Online Global Marketing Specialist and Digital Marketing Services provider.">
+<title>Asim Krishna Roy | Online Global Marketing Specialist</title>
 
 <style>
 *{box-sizing:border-box}
@@ -24,22 +24,54 @@ li{margin:6px 0}
 .btn{display:inline-block;padding:12px 17px;border-radius:10px;text-decoration:none;font-weight:700;background:#111827;color:#fff}
 .contact p{margin:8px 0}
 .footer{text-align:center;padding:20px 10px 35px;font-weight:600}
-@media(max-width:600px){.hero h1{font-size:28px}.card{padding:21px}.btn{width:100%;text-align:center}}
+
+/* Top-Right Music Button Styling */
+#musicBtn{
+  position:fixed;
+  top:16px;
+  right:16px;
+  z-index:9999;
+  background-color:#2563eb;
+  color:#ffffff;
+  border:none;
+  padding:10px 16px;
+  border-radius:25px;
+  font-size:14px;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+  transition:background-color 0.2s ease;
+}
+
+@media(max-width:600px){
+  .hero h1{font-size:28px}
+  .card{padding:21px}
+  .btn{width:100%;text-align:center}
+  #musicBtn{top:12px;right:12px;padding:8px 14px;font-size:13px}
+}
 </style>
 </head>
 
 <body>
+
+<!-- Music Player Button (Top-Right) -->
+<button id="musicBtn" onclick="toggleMusic()">🎵 Play Music</button>
+
+<audio id="bgMusic" loop>
+  <source src="music7.mp3" type="audio/mpeg">
+</audio>
+
 <div class="container">
 
 <section class="hero">
 <img class="profile-photo" src="https://i.postimg.cc/K4XqYGKj/f2626ef5-74cc-4681-b0b1-c913b7dcc139-20260715-145941-0000.png" alt="Asim Krishna Roy - Profile Photo">
 <h1>Asim Krishna Roy</h1>
-<div class="tagline">Online Marketing Specialist | Digital Marketing Services</div>
+<div class="tagline">Online Global Marketing Specialist | Digital Marketing Services</div>
 </section>
 
 <section class="card">
 <h2>Welcome!</h2>
-<p>I'm Asim Krishna Roy, an Online Marketing Specialist dedicated to helping individuals and businesses build a strong digital presence through professional, creative, and user-friendly digital solutions.</p>
+<p>I'm Asim Krishna Roy, an Online Global Marketing Specialist dedicated to helping individuals and businesses build a strong digital presence through professional, creative, and user-friendly digital solutions.</p>
 <p>I provide reliable and business-focused digital services designed to improve communication, branding, content creation, and online visibility.</p>
 </section>
 
@@ -110,11 +142,11 @@ li{margin:6px 0}
 
 <section class="card contact">
 <h2>Contact Me</h2>
-<p><strong>Asim Krishna Roy</strong><br>Online Marketing Services</p>
+<p><strong>Asim Krishna Roy</strong><br>Online Global Marketing Services</p>
 
 <div class="buttons">
 <a class="btn" href="tel:+919775116933">📞 Call Me</a>
-<a class="btn" href="https://wa.me/919775116933" target="_blank" rel="noopener">💬 WhatsApp</a>
+<a class="btn" href="https://wa.me" target="_blank" rel="noopener">💬 WhatsApp</a>
 <a class="btn" href="mailto:asimkroy43@gmail.com">📧 Email Me</a>
 </div>
 
@@ -128,79 +160,26 @@ li{margin:6px 0}
 <h3>Let's build your digital presence together! 🚀</h3>
 </section>
 
-<div class="footer">© Asim Krishna Roy · Online Marketing Services</div>
+<div class="footer">© Asim Krishna Roy · Online Global Marketing Services</div>
 
 </div>
-<!-- Floating Background Music Button & Audio -->
-<style>
-  #bg-music-btn {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    z-index: 9999;
-    background: linear-gradient(135deg, #2b1d0e, #4a3219);
-    color: #ffd700;
-    border: 1.5px solid #ffd700;
-    border-radius: 50px;
-    padding: 10px 18px;
-    font-family: Arial, sans-serif;
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 0.5px;
-    cursor: pointer;
-    box-shadow: 0 0 12px rgba(255, 215, 0, 0.4);
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    transition: all 0.3s ease;
-  }
-  #bg-music-btn:hover {
-    box-shadow: 0 0 18px rgba(255, 255, 255, 0.8);
-    transform: scale(1.05);
-  }
-</style>
-
-<audio id="portfolio-bg-music" loop>
-  <source src="music7.mp3" type="audio/mpeg">
-</audio>
-
-<button id="bg-music-btn" onclick="togglePortfolioMusic()">
-  <span id="music-icon">🎵</span>
-  <span id="music-text">Play Music</span>
-</button>
 
 <script>
-  var bgAudio = document.getElementById("portfolio-bg-music");
-  var musicBtnText = document.getElementById("music-text");
-  var musicBtnIcon = document.getElementById("music-icon");
-  var hasAutoStarted = false;
+  var music = document.getElementById("bgMusic");
+  var btn = document.getElementById("musicBtn");
 
-  bgAudio.volume = 0.4; // মিউজিকের সাউন্ড ৪০% রাখা হয়েছে যাতে খুব মিষ্টি শোনায়
-
-  function togglePortfolioMusic() {
-    if (bgAudio.paused) {
-      bgAudio.play();
-      musicBtnText.innerText = "Music: ON";
-      musicBtnIcon.innerText = "🎶";
+  function toggleMusic() {
+    if (music.paused) {
+      music.play();
+      btn.innerHTML = "🔇 Music Off";
+      btn.style.backgroundColor = "#dc2626";
     } else {
-      bgAudio.pause();
-      musicBtnText.innerText = "Music: OFF";
-      musicBtnIcon.innerText = "🔇";
+      music.pause();
+      btn.innerHTML = "🎵 Play Music";
+      btn.style.backgroundColor = "#2563eb";
     }
   }
-
-  // ক্লায়েন্ট পেজে ঢুকে যেকোনো জায়গায় প্রথমবার টাচ বা ক্লিক করলেই মিউজিক চালু হবে
-  document.body.addEventListener("click", function(event) {
-    if (!hasAutoStarted && event.target.id !== "bg-music-btn" && !event.target.closest("#bg-music-btn")) {
-      bgAudio.play().then(function() {
-        hasAutoStarted = true;
-        musicBtnText.innerText = "Music: ON";
-        musicBtnIcon.innerText = "🎶";
-      }).catch(function(error) {
-        // ব্রাউজার ব্লক করলে বাটনে ক্লিক করে চালানো যাবে
-      });
-    }
-  }, { once: true });
 </script>
+
 </body>
 </html>
