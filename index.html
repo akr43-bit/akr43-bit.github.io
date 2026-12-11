@@ -25,6 +25,39 @@ li{margin:6px 0}
 .contact p{margin:8px 0}
 .footer{text-align:center;padding:20px 10px 35px;font-weight:600}
 
+/* Certificates Grid Styling */
+.cert-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:16px;
+  margin-top:16px;
+}
+.cert-item{
+  background:#f8fafc;
+  border:1px solid #e2e8f0;
+  border-radius:12px;
+  padding:10px;
+  text-align:center;
+  transition:transform 0.2s ease, box-shadow 0.2s ease;
+}
+.cert-item:hover{
+  transform:translateY(-3px);
+  box-shadow:0 6px 16px rgba(0,0,0,0.08);
+}
+.cert-item img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:8px;
+  display:block;
+}
+.cert-title{
+  margin-top:8px;
+  font-size:14px;
+  font-weight:700;
+  color:#334155;
+}
+
 /* Top-Right Music Button Styling */
 #musicBtn{
   position:fixed;
@@ -43,10 +76,16 @@ li{margin:6px 0}
   transition:background-color 0.2s ease;
 }
 
+@media(max-width:768px){
+  .cert-grid{grid-template-columns:repeat(2, 1fr)}
+}
+
 @media(max-width:600px){
   .hero h1{font-size:28px}
   .card{padding:21px}
   .btn{width:100%;text-align:center}
+  .cert-grid{grid-template-columns:1fr}
+  .cert-item img{height:auto}
   #musicBtn{top:12px;right:12px;padding:8px 14px;font-size:13px}
 }
 </style>
@@ -64,7 +103,7 @@ li{margin:6px 0}
 <div class="container">
 
 <section class="hero">
-<img class="profile-photo" src="https://i.postimg.cc/K4XqYGKj/f2626ef5-74cc-4681-b0b1-c913b7dcc139-20260715-145941-0000.png" alt="Asim Krishna Roy - Profile Photo">
+<img class="profile-photo" src="https://postimg.cc" alt="Asim Krishna Roy - Profile Photo">
 <h1>Asim Krishna Roy</h1>
 <div class="tagline">Online Global Marketing Specialist | Digital Marketing Services</div>
 </section>
@@ -121,6 +160,48 @@ li{margin:6px 0}
 
 <h3>Other Professional Courses</h3>
 <p>Completed additional online courses and training programmes related to digital skills, online marketing, content creation, technology and other professional areas.</p>
+</section>
+
+<section class="card">
+<h2>Certificates &amp; Achievements</h2>
+<div class="cert-grid">
+  <div class="cert-item">
+    <a href="cert1.jpg" target="_blank"><img src="cert1.jpg" alt="Certificate 1"></a>
+    <div class="cert-title">Certificate 1</div>
+  </div>
+  <div class="cert-item">
+    <a href="cert2.jpg" target="_blank"><img src="cert2.jpg" alt="Certificate 2"></a>
+    <div class="cert-title">Certificate 2</div>
+  </div>
+  <div class="cert-item">
+    <a href="cert3.jpg" target="_blank"><img src="cert3.jpg" alt="Certificate 3"></a>
+    <div class="cert-title">Certificate 3</div>
+  </div>
+  <div class="cert-item">
+    <a href="cert4.jpg" target="_blank"><img src="cert4.jpg" alt="Certificate 4"></a>
+    <div class="cert-title">Certificate 4</div>
+  </div>
+  <div class="cert-item">
+    <a href="cert5.jpg" target="_blank"><img src="cert5.jpg" alt="Certificate 5"></a>
+    <div class="cert-title">Certificate 5</div>
+  </div>
+  <div class="cert-item">
+    <a href="cert6.jpg" target="_blank"><img src="cert6.jpg" alt="Certificate 6"></a>
+    <div class="cert-title">Certificate 6</div>
+  </div>
+  <div class="cert-item">
+    <a href="cert7.jpg" target="_blank"><img src="cert7.jpg" alt="Certificate 7"></a>
+    <div class="cert-title">Certificate 7</div>
+  </div>
+  <div class="cert-item">
+    <a href="cert8.jpg" target="_blank"><img src="cert8.jpg" alt="Certificate 8"></a>
+    <div class="cert-title">Certificate 8</div>
+  </div>
+  <div class="cert-item">
+    <a href="cert9.jpg" target="_blank"><img src="cert9.jpg" alt="Certificate 9"></a>
+    <div class="cert-title">Certificate 9</div>
+  </div>
+</div>
 </section>
 
 <section class="card">
