@@ -3,13 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portfolio of Asim Krishna Roy, Online Global Marketing Specialist and Digital Marketing Services provider.">
-<title>Asim Krishna Roy | Online Global Marketing Specialist</title>
+<meta name="description" content="Portfolio of Asim Krishna Roy, Online Marketing Specialist and Digital Marketing Services provider.">
+<title>Asim Krishna Roy | Online Marketing Specialist</title>
 
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.65;background:#f4f7fb;color:#1f2937}
 .container{max-width:950px;margin:auto;padding:18px}
+
+/* অ্যানিমেটেড নোটিশ ব্যানার */
+.marquee-banner{width:100%;background:linear-gradient(90deg,#ff1493,#8a2be2,#ff1493);color:#fff;padding:12px 0;overflow:hidden;white-space:nowrap;box-shadow:0 4px 14px rgba(255,20,147,.35);border-radius:12px;margin:10px 0 18px;font-weight:700;font-size:15px;letter-spacing:.4px}
+.marquee-text{display:inline-block;padding-left:100%;animation:scrollNotice 18s linear infinite}
+@keyframes scrollNotice{0%{transform:translateX(0)}100%{transform:translateX(-100%)}}
+
 .hero,.card{background:#fff;border-radius:18px;box-shadow:0 6px 24px rgba(0,0,0,.08)}
 .hero{text-align:center;padding:38px 24px;margin:18px 0}
 .profile-photo{width:120px;height:120px;object-fit:cover;object-position:center;border-radius:50%;display:block;margin:0 auto 18px}
@@ -25,93 +31,103 @@ li{margin:6px 0}
 .contact p{margin:8px 0}
 .footer{text-align:center;padding:20px 10px 35px;font-weight:600}
 
-/* Certificates Grid Styling */
-.cert-grid{
-  display:grid;
-  grid-template-columns:repeat(3, 1fr);
-  gap:16px;
-  margin-top:16px;
-}
-.cert-item{
-  background:#f8fafc;
-  border:1px solid #e2e8f0;
-  border-radius:12px;
-  padding:10px;
-  text-align:center;
-  transition:transform 0.2s ease, box-shadow 0.2s ease;
-}
-.cert-item:hover{
-  transform:translateY(-3px);
-  box-shadow:0 6px 16px rgba(0,0,0,0.08);
-}
-.cert-item img{
-  width:100%;
-  height:180px;
-  object-fit:cover;
-  border-radius:8px;
-  display:block;
-}
-.cert-title{
-  margin-top:8px;
-  font-size:14px;
-  font-weight:700;
-  color:#334155;
-}
+/* ৯টি ডিজাইনের পোর্টফোলিও গ্যালারি */
+.portfolio-intro{color:#4b5563;margin-bottom:18px;font-size:15px}
+.portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.design-card{background:#1e1e2f;border:2px solid #ff69b4;border-radius:14px;padding:14px;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.18);display:flex;flex-direction:column;justify-content:space-between}
+.design-tag{display:inline-block;background:#ff1493;color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:20px;margin:0 auto 10px}
+.design-card img{width:100%;height:auto;border-radius:8px;margin-bottom:10px;background:#fff}
+.design-title{color:#fff;font-size:15px;font-weight:700;margin:0}
 
-/* Top-Right Music Button Styling */
-#musicBtn{
-  position:fixed;
-  top:16px;
-  right:16px;
-  z-index:9999;
-  background-color:#2563eb;
-  color:#ffffff;
-  border:none;
-  padding:10px 16px;
-  border-radius:25px;
-  font-size:14px;
-  font-weight:700;
-  cursor:pointer;
-  box-shadow:0 4px 12px rgba(0,0,0,0.2);
-  transition:background-color 0.2s ease;
-}
-
-@media(max-width:768px){
-  .cert-grid{grid-template-columns:repeat(2, 1fr)}
-}
-
-@media(max-width:600px){
-  .hero h1{font-size:28px}
-  .card{padding:21px}
-  .btn{width:100%;text-align:center}
-  .cert-grid{grid-template-columns:1fr}
-  .cert-item img{height:auto}
-  #musicBtn{top:12px;right:12px;padding:8px 14px;font-size:13px}
-}
+@media(max-width:600px){.hero h1{font-size:28px}.card{padding:21px}.btn{width:100%;text-align:center}}
 </style>
 </head>
 
 <body>
-
-<!-- Music Player Button (Top-Right) -->
-<button id="musicBtn" onclick="toggleMusic()">🎵 Play Music</button>
-
-<audio id="bgMusic" loop>
-  <source src="music7.mp3" type="audio/mpeg">
-</audio>
-
 <div class="container">
+
+<!-- ১. সবসময় চলমান অ্যানিমেটেড নোটিশ -->
+<div class="marquee-banner">
+  <div class="marquee-text">
+    ✦ CONTACT BY EMAIL ONLY (asimkroy43@gmail.com) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; ✦ 100% CUSTOMIZATION AVAILABLE AS PER CLIENT REQUIREMENTS &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; ✦ CLICKABLE EMAIL SIGNATURES &amp; DIGITAL BUSINESS CARDS ✦
+  </div>
+</div>
 
 <section class="hero">
 <img class="profile-photo" src="https://postimg.cc" alt="Asim Krishna Roy - Profile Photo">
 <h1>Asim Krishna Roy</h1>
-<div class="tagline">Online Global Marketing Specialist | Digital Marketing Services</div>
+<div class="tagline">Online Marketing Specialist | Digital Marketing Services</div>
 </section>
 
 <section class="card">
 <h2>Welcome!</h2>
-<p>I'm Asim Krishna Roy, an Online Global Marketing Specialist dedicated to helping individuals and businesses build a strong digital presence through professional, creative, and user-friendly digital solutions.</p>
+<p>I'm Asim Krishna Roy, an Online Marketing Specialist dedicated to helping individuals and businesses build a strong digital presence through professional, creative, and user-friendly digital solutions.</p>
 <p>I provide reliable and business-focused digital services designed to improve communication, branding, content creation, and online visibility.</p>
+</section>
+
+<!-- ২. নতুন ৯টি ডিজাইনের গ্যালারি সেকশন -->
+<section class="card">
+<h2>My Signature &amp; Digital Card Samples (9 Designs)</h2>
+<p class="portfolio-intro">Explore my sample work across Google Docs Email Signatures, Clickable HTML Email Signatures, and HTML Digital Business Cards. <strong>100% customization is available</strong> based on your brand, colors, and requirements. <strong>Contact by Email Only.</strong></p>
+
+<div class="portfolio-grid">
+  <!-- ৩টি Google Docs Email Signature -->
+  <div class="design-card">
+    <span class="design-tag">Google Docs Signature #01</span>
+    <img src="IMAGE_LINK_1" alt="Google Docs Email Signature 1">
+    <p class="design-title">Classic Detailed Docs Signature</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">Google Docs Signature #02</span>
+    <img src="IMAGE_LINK_2" alt="Google Docs Email Signature 2">
+    <p class="design-title">QR Code Docs Email Signature</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">Google Docs Signature #03</span>
+    <img src="IMAGE_LINK_3" alt="Google Docs Email Signature 3">
+    <p class="design-title">Gradient QR &amp; Call Action Docs Signature</p>
+  </div>
+
+  <!-- ৩টি HTML Email Signature -->
+  <div class="design-card">
+    <span class="design-tag">HTML Signature #04</span>
+    <img src="IMAGE_LINK_4" alt="HTML Email Signature 1">
+    <p class="design-title">Corporate Navy &amp; Gold HTML Signature</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">HTML Signature #05</span>
+    <img src="IMAGE_LINK_5" alt="HTML Email Signature 2">
+    <p class="design-title">Global Marketing Glowing HTML Signature</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">HTML Signature #06</span>
+    <img src="IMAGE_LINK_6" alt="HTML Email Signature 3">
+    <p class="design-title">Royal Green &amp; QR HTML Signature</p>
+  </div>
+
+  <!-- ৩টি HTML Digital Business Card -->
+  <div class="design-card">
+    <span class="design-tag">HTML Digital Card #07</span>
+    <img src="IMAGE_LINK_7" alt="HTML Digital Business Card 1">
+    <p class="design-title">Exclusive Global Digital Business Card</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">HTML Digital Card #08</span>
+    <img src="IMAGE_LINK_8" alt="HTML Digital Business Card 2">
+    <p class="design-title">Crafted Global Digital Business Card</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">HTML Digital Card #09</span>
+    <img src="IMAGE_LINK_9" alt="HTML Digital Business Card 3">
+    <p class="design-title">Global Edition Digital Business Card</p>
+  </div>
+</div>
 </section>
 
 <section class="card">
@@ -161,46 +177,18 @@ li{margin:6px 0}
 <h3>Other Professional Courses</h3>
 <p>Completed additional online courses and training programmes related to digital skills, online marketing, content creation, technology and other professional areas.</p>
 </section>
-
 <section class="card">
 <h2>Certificates &amp; Achievements</h2>
-<div class="cert-grid">
-  <div class="cert-item">
-    <a href="cert1.jpg" target="_blank"><img src="cert1.jpg" alt="Certificate 1"></a>
-    <div class="cert-title">Certificate 1</div>
-  </div>
-  <div class="cert-item">
-    <a href="cert2.jpg" target="_blank"><img src="cert2.jpg" alt="Certificate 2"></a>
-    <div class="cert-title">Certificate 2</div>
-  </div>
-  <div class="cert-item">
-    <a href="cert3.jpg" target="_blank"><img src="cert3.jpg" alt="Certificate 3"></a>
-    <div class="cert-title">Certificate 3</div>
-  </div>
-  <div class="cert-item">
-    <a href="cert4.jpg" target="_blank"><img src="cert4.jpg" alt="Certificate 4"></a>
-    <div class="cert-title">Certificate 4</div>
-  </div>
-  <div class="cert-item">
-    <a href="cert5.jpg" target="_blank"><img src="cert5.jpg" alt="Certificate 5"></a>
-    <div class="cert-title">Certificate 5</div>
-  </div>
-  <div class="cert-item">
-    <a href="cert6.jpg" target="_blank"><img src="cert6.jpg" alt="Certificate 6"></a>
-    <div class="cert-title">Certificate 6</div>
-  </div>
-  <div class="cert-item">
-    <a href="cert7.jpg" target="_blank"><img src="cert7.jpg" alt="Certificate 7"></a>
-    <div class="cert-title">Certificate 7</div>
-  </div>
-  <div class="cert-item">
-    <a href="cert8.jpg" target="_blank"><img src="cert8.jpg" alt="Certificate 8"></a>
-    <div class="cert-title">Certificate 8</div>
-  </div>
-  <div class="cert-item">
-    <a href="cert9.jpg" target="_blank"><img src="cert9.jpg" alt="Certificate 9"></a>
-    <div class="cert-title">Certificate 9</div>
-  </div>
+<div class="portfolio-grid">
+  <div class="design-card"><img src="cert1.jpg" alt="Certificate 1"></div>
+  <div class="design-card"><img src="cert2.jpg" alt="Certificate 2"></div>
+  <div class="design-card"><img src="cert3.jpg" alt="Certificate 3"></div>
+  <div class="design-card"><img src="cert4.jpg" alt="Certificate 4"></div>
+  <div class="design-card"><img src="cert5.jpg" alt="Certificate 5"></div>
+  <div class="design-card"><img src="cert6.jpg" alt="Certificate 6"></div>
+  <div class="design-card"><img src="cert7.jpg" alt="Certificate 7"></div>
+  <div class="design-card"><img src="cert8.jpg" alt="Certificate 8"></div>
+  <div class="design-card"><img src="cert9.jpg" alt="Certificate 9"></div>
 </div>
 </section>
 
@@ -223,7 +211,7 @@ li{margin:6px 0}
 
 <section class="card contact">
 <h2>Contact Me</h2>
-<p><strong>Asim Krishna Roy</strong><br>Online Global Marketing Services</p>
+<p><strong>Asim Krishna Roy</strong><br>Online Marketing Services</p>
 
 <div class="buttons">
 <a class="btn" href="tel:+919775116933">📞 Call Me</a>
@@ -241,26 +229,77 @@ li{margin:6px 0}
 <h3>Let's build your digital presence together! 🚀</h3>
 </section>
 
-<div class="footer">© Asim Krishna Roy · Online Global Marketing Services</div>
+<div class="footer">© Asim Krishna Roy · Online Marketing Services</div>
 
 </div>
+<!-- Floating Background Music Button & Audio -->
+<style>
+  #bg-music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    background: linear-gradient(135deg, #2b1d0e, #4a3219);
+    color: #ffd700;
+    border: 1.5px solid #ffd700;
+    border-radius: 50px;
+    padding: 10px 18px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+  }
+  #bg-music-btn:hover {
+    box-shadow: 0 0 18px rgba(255, 255, 255, 0.8);
+    transform: scale(1.05);
+  }
+</style>
+
+<audio id="portfolio-bg-music" loop>
+  <source src="music7.mp3" type="audio/mpeg">
+</audio>
+
+<button id="bg-music-btn" onclick="togglePortfolioMusic()">
+  <span id="music-icon">🎵</span>
+  <span id="music-text">Play Music</span>
+</button>
 
 <script>
-  var music = document.getElementById("bgMusic");
-  var btn = document.getElementById("musicBtn");
+  var bgAudio = document.getElementById("portfolio-bg-music");
+  var musicBtnText = document.getElementById("music-text");
+  var musicBtnIcon = document.getElementById("music-icon");
+  var hasAutoStarted = false;
 
-  function toggleMusic() {
-    if (music.paused) {
-      music.play();
-      btn.innerHTML = "🔇 Music Off";
-      btn.style.backgroundColor = "#dc2626";
+  bgAudio.volume = 0.4;
+
+  function togglePortfolioMusic() {
+    if (bgAudio.paused) {
+      bgAudio.play();
+      musicBtnText.innerText = "Music: ON";
+      musicBtnIcon.innerText = "🎶";
     } else {
-      music.pause();
-      btn.innerHTML = "🎵 Play Music";
-      btn.style.backgroundColor = "#2563eb";
+      bgAudio.pause();
+      musicBtnText.innerText = "Music: OFF";
+      musicBtnIcon.innerText = "🔇";
     }
   }
-</script>
 
+  document.body.addEventListener("click", function(event) {
+    if (!hasAutoStarted && event.target.id !== "bg-music-btn" && !event.target.closest("#bg-music-btn")) {
+      bgAudio.play().then(function() {
+        hasAutoStarted = true;
+        musicBtnText.innerText = "Music: ON";
+        musicBtnIcon.innerText = "🎶";
+      }).catch(function(error) {});
+    }
+  }, { once: true });
+</script>
 </body>
 </html>
+
