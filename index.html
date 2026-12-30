@@ -35,13 +35,13 @@ body{margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.65;background
   transform: scale(1.04);
 }
 
-/* হীরের জ্যোতির মতো ফেড ইন/আউট নোটিশ ব্যানার (বড় ফন্ট সাইজসহ) */
+/* হীরের জ্যোতির মতো উজ্জ্বল ফেড ইন/আউট নোটিশ ব্যানার */
 .diamond-banner{
   position:relative;
   width:100%;
-  min-height:76px;
-  background:radial-gradient(circle at center, #1b2438 0%, #0b0f19 100%);
-  border:2px solid #b9f2ff;
+  min-height:80px;
+  background:radial-gradient(circle at center, #263859 0%, #111827 100%);
+  border:2px solid #e0ffff;
   border-radius:14px;
   margin:18px 0;
   display:flex;
@@ -50,19 +50,18 @@ body{margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.65;background
   text-align:center;
   padding:14px 16px;
   overflow:hidden;
-  box-shadow:0 0 18px rgba(185,242,255,0.55), inset 0 0 14px rgba(255,255,255,0.25);
+  box-shadow:0 0 24px rgba(185,242,255,0.85), inset 0 0 22px rgba(255,255,255,0.45);
 }
 .diamond-msg{
   position:absolute;
-  width:92%;
+  width:94%;
   opacity:0;
   font-weight:800;
-  font-size:19px;
-  letter-spacing:0.6px;
-  background:linear-gradient(90deg, #ffffff, #b9f2ff, #e0ffff, #ffffff);
-  -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
-  filter:drop-shadow(0 0 8px rgba(255,255,255,0.9)) drop-shadow(0 0 16px rgba(135,206,250,0.85));
+  font-size:20px;
+  letter-spacing:1.4px;
+  word-spacing:4px;
+  color:#ffffff;
+  text-shadow:0 0 8px #ffffff, 0 0 16px #b9f2ff, 0 0 28px #7dd3fc;
   animation:diamondFadeCycle 16s infinite;
 }
 .diamond-msg:nth-child(1){animation-delay:0s}
@@ -93,7 +92,7 @@ li{margin:6px 0}
 .contact p{margin:8px 0}
 .footer{text-align:center;padding:20px 10px 35px;font-weight:600}
 
-/* ৯টি ডিজাইনের পোর্টফোলিও গ্যালারি */
+/* ডিজাইন ও QR কোডের পোর্টফোলিও গ্যালারি */
 .portfolio-intro{color:#4b5563;margin-bottom:18px;font-size:15px}
 .portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .design-card{background:#1e1e2f;border:2px solid #ff69b4;border-radius:14px;padding:14px;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.18);display:flex;flex-direction:column;justify-content:space-between}
@@ -105,8 +104,8 @@ li{margin:6px 0}
   .hero h1{font-size:28px}
   .card{padding:21px}
   .btn{width:100%;text-align:center}
-  .diamond-banner{min-height:84px}
-  .diamond-msg{font-size:16.5px}
+  .diamond-banner{min-height:88px}
+  .diamond-msg{font-size:17px;letter-spacing:1.1px;word-spacing:3px}
 }
 </style>
 </head>
@@ -129,13 +128,14 @@ li{margin:6px 0}
 <div class="tagline">Online Marketing Specialist | Digital Marketing Services</div>
 </section>
 
-<!-- হীরের জ্যোতির মতো একটার পর একটা ভেসে ওঠা নোটিশ (এখন নাম ও পদবীর নিচে এবং Welcome-এর উপরে) -->
+<!-- হীরের জ্যোতির মতো উজ্জ্বল নোটিশ ব্যানার -->
 <div class="diamond-banner">
   <div class="diamond-msg">💎 100% CUSTOMIZATION AVAILABLE FOR CLIENTS 💎</div>
   <div class="diamond-msg">💎 CONTACT BY EMAIL ONLY 💎</div>
   <div class="diamond-msg">💎 EMAIL: asimkroy43@gmail.com 💎</div>
   <div class="diamond-msg">💎 CLICKABLE EMAIL SIGNATURES WITH DIGITAL BUSINESS CARDS 💎</div>
 </div>
+
 <section class="card">
 <h2>Welcome!</h2>
 <p>I'm Asim Krishna Roy, an Online Marketing Specialist dedicated to helping individuals and businesses build a strong digital presence through professional, creative, and user-friendly digital solutions.</p>
@@ -203,6 +203,67 @@ li{margin:6px 0}
     <span class="design-tag">HTML Digital Card #09</span>
     <img src="card3.png" alt="HTML Digital Business Card 3">
     <p class="design-title">Global Edition Digital Business Card</p>
+  </div>
+</div>
+</section>
+<!-- ৯টি কাস্টম QR কোডের গ্যালারি সেকশন -->
+<section class="card">
+<h2>My Custom QR Code Designs (9 Designs)</h2>
+<p class="portfolio-intro">Explore my custom scannable QR Code designs featuring unique styles, brand colors, logos, profile photos, and custom text. <strong>100% customization is available</strong> for your business, website, or digital card.</p>
+
+<div class="portfolio-grid">
+  <div class="design-card">
+    <span class="design-tag">Custom QR Code #01</span>
+    <img src="qr-code5.png" alt="Custom QR Code Design 1">
+    <p class="design-title">Custom Branded QR Code #01</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">Custom QR Code #02</span>
+    <img src="qr-code6.png" alt="Custom QR Code Design 2">
+    <p class="design-title">Custom Branded QR Code #02</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">Custom QR Code #03</span>
+    <img src="qr-code7.png" alt="Custom QR Code Design 3">
+    <p class="design-title">Custom Branded QR Code #03</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">Custom QR Code #04</span>
+    <img src="qr-code8.png" alt="Custom QR Code Design 4">
+    <p class="design-title">Custom Branded QR Code #04</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">Custom QR Code #05</span>
+    <img src="qr-code9.png" alt="Custom QR Code Design 5">
+    <p class="design-title">Custom Branded QR Code #05</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">Custom QR Code #06</span>
+    <img src="qr-code10.png" alt="Custom QR Code Design 6">
+    <p class="design-title">Custom Branded QR Code #06</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">Custom QR Code #07</span>
+    <img src="qr-code111.png" alt="Custom QR Code Design 7">
+    <p class="design-title">Custom Branded QR Code #07</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">Custom QR Code #08</span>
+    <img src="qr-code12.png" alt="Custom QR Code Design 8">
+    <p class="design-title">Custom Branded QR Code #08</p>
+  </div>
+
+  <div class="design-card">
+    <span class="design-tag">Custom QR Code #09</span>
+    <img src="qr-code13.png" alt="Custom QR Code Design 9">
+    <p class="design-title">Custom Branded QR Code #09</p>
   </div>
 </div>
 </section>
@@ -347,4 +408,3 @@ li{margin:6px 0}
 </script>
 </body>
 </html>
-
