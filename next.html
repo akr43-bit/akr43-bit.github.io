@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b12">
+<title>Digital Services & QR Code - Asim Krishna Roy</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 22px 12px;
+  background: #eef1f5;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+  background: linear-gradient(155deg, #151a25, #07090e 70%);
+  border: 2px solid #c9a44c;
+  border-radius: 22px;
+  box-shadow: 0 14px 38px rgba(0,0,0,0.24);
+}
+
+.top-line {
+  height: 5px;
+  background: linear-gradient(90deg, #9b7526, #ffe7a0, #c9a44c, #fff0bd);
+}
+
+.top-nav {
+  padding: 18px 19px 8px;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 16px;
+  background: linear-gradient(135deg, #1b2232, #2b354a);
+  border: 1.5px solid #d8b65c;
+  border-radius: 8px;
+  color: #f8e5a6;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.8px;
+  transition: opacity 0.2s ease;
+}
+
+.back-btn:active {
+  opacity: 0.72;
+}
+
+.header-mini {
+  padding: 10px 20px 14px;
+  text-align: center;
+}
+
+.brand {
+  color: #f5d77f;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  font-weight: bold;
+}
+
+.gold-rule {
+  width: 72px;
+  height: 2px;
+  margin: 14px auto 4px;
+  background: linear-gradient(90deg, transparent, #e4c16a, transparent);
+}
+
+.section-label {
+  color: #e9ca78;
+  text-align: center;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin: 0 0 14px;
+}
+
+.services {
+  margin: 0 19px 22px;
+  padding: 18px 14px;
+  text-align: center;
+  border: 1px solid #45404a;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.025);
+}
+
+.services p {
+  margin: 0;
+  color: #d2d5de;
+  font-size: 12px;
+  line-height: 2.1;
+}
+
+.services strong {
+  color: #f0d38a;
+  font-weight: normal;
+}
+
+.qr-section {
+  text-align: center;
+  padding: 0 19px 24px;
+}
+
+.qr-link {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.qr-box {
+  width: 140px;
+  height: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  padding: 6px;
+  background: #ffffff;
+  border: 2.5px solid #d6b75f;
+  border-radius: 12px;
+  color: #555555;
+  font-size: 13px;
+  font-weight: bold;
+  box-shadow: 0 0 18px rgba(214, 183, 95, 0.2);
+}
+
+.qr-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.qr-box span {
+  display: block;
+  margin-top: 5px;
+  font-size: 9px;
+  font-weight: normal;
+}
+
+.qr-note {
+  margin: 0 0 18px;
+  color: #aeb5c2;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.bottom-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 46px;
+  padding: 12px;
+  background: linear-gradient(135deg, #d8b45b, #f8e5a6);
+  border-radius: 9px;
+  color: #15120a;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.6px;
+}
+
+.footer {
+  padding: 15px 12px;
+  background: rgba(0,0,0,0.28);
+  border-top: 1px solid #5e4c2a;
+  color: #d5bd80;
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.8;
+  letter-spacing: 0.6px;
+}
+
+.footer a {
+  color: #f3d991;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+  <div class="top-line"></div>
+
+  <div class="top-nav">
+    <a class="back-btn" href="business.html">← &nbsp; BACK</a>
+  </div>
+
+  <div class="header-mini">
+    <div class="brand">✦ ASIM KRISHNA ROY ✦</div>
+    <div class="gold-rule"></div>
+  </div>
+
+  <section class="services">
+    <div class="section-label">MY DIGITAL SERVICES</div>
+
+    <p>
+      <strong>Clickable Email Signatures</strong><br>
+      Digital Business Cards<br>
+      <strong>QR Code Creation</strong><br>
+      Social Media & Digital Marketing Support<br>
+      Canva Graphics & AI-Assisted Solutions
+    </p>
+  </section>
+
+  <section class="qr-section">
+
+    <!-- নিচের href="#" এর # মুছে সেখানে আপনার পছন্দের লিংকটি পেস্ট করবেন -->
+    <a class="qr-link" href="#" target="_blank" rel="noopener noreferrer">
+      <div class="qr-box">
+        <!-- যখন আসল QR কোডের ছবির লিংক বসাবেন, তখন নিচের QR Code লেখাটি মুছে দিয়ে img লাইনটি চালু করবেন -->
+        QR Code
+        <span>ADD YOUR LINK HERE</span>
+
+        <!-- <img src="এখানে_QR_কোডের_ইমেজ_লিংক_বসান" alt="QR Code"> -->
+      </div>
+    </a>
+
+    <p class="qr-note">YOUR DIGITAL CONNECTION STARTS HERE</p>
+
+    <a class="bottom-back" href="business.html">
+      ← &nbsp; BACK TO PREVIOUS PAGE
+    </a>
+  </section>
+
+  <footer class="footer">
+    <div>✦ INDIA IS GREAT ✦</div>
+    <div>Purba Medinipur, West Bengal, India</div>
+    <div>© Asim Krishna Roy · Digital Business Card</div>
+    <div>
+      <a href="https://akr43-bit.github.io/index.html"
+         target="_blank"
+         rel="noopener noreferrer">
+        akr43-bit.github.io
+      </a>
+    </div>
+  </footer>
+
+</main>
+
+</body>
+</html>
